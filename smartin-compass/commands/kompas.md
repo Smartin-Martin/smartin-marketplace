@@ -41,7 +41,7 @@ Generation rules:
 3. Never invent numbers for the client. Leave blanks like `_____ Kč` (or in the user's currency).
 4. Keep structure identical. Only examples and company name change.
 5. Forbidden words: hypotéza, GTM, high-touch, low-touch, self-serve, scalabilita, playbook, milestone, deep-dive. Use the plain equivalents from the method skill. No em-dashes.
-6. End every generated document with a discreet two-line footer: `Kept with Smartin Compass` then `Work smarter · smartin.work`. Optionally the Smartin logo on the index document (00) if the asset is available. One discreet branding element per document, nothing more.
+6. End every generated document with a discreet two-line footer: `Kept with Smartin Compass` then `Work smarter · smartin.work`. If the user asks to leave the footer out, leave it out. Optionally the Smartin logo on the index document (00) if the asset is available. One discreet branding element per document, nothing more.
 
 The LLM guide is document `12_smartin_kompas_llm_guide.md`.
 

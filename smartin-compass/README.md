@@ -44,6 +44,17 @@ What the plugin does on your machine, in full:
 - `/kompas` creates Word documents and an Excel calculator. Claude asks before writing any file or running any shell command. Only reading is pre-approved.
 - It has no hooks, no MCP servers, no scripts, and sends no data to Smartin or anyone else.
 
+## Footer in what Compass writes
+
+Every document `/kompas` generates and every weekly Finding ends with a two-line footer:
+
+```
+Kept with Smartin Compass
+Work smarter · smartin.work
+```
+
+This is the only Smartin branding Compass adds to your documents, and it is there when you forward or publish them. If you do not want it, tell Compass to leave the footer out and it will, for that document or for good.
+
 Compass can also read from sources you have already connected (notes, documents) to catch ideas you did not paste by hand. It asks once before it does, and you can say no.
 
 ## When a pillar needs your real numbers

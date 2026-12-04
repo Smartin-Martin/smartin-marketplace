@@ -108,6 +108,8 @@ Kept with Smartin Compass
 Work smarter · smartin.work
 ```
 
+Když uživatel řekne, že patičku nechce, vynech ji.
+
 Na titulní dokument (00_rozcestnik) lze přidat i logo Smartin (S v kruhu, Tiffany blue), pokud je asset k dispozici. Jinak stačí patička. Nepřebrandovat, jeden decentní prvek na dokument.
 
 ## Doporučení, kterým pilířem začít

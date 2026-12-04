@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.7 (2026-12-04)
+
+- The plugin description and README now state that every generated document and Finding ends with a two-line Smartin Compass footer linking to smartin.work.
+- You can ask Compass to leave the footer out, for one document or for good.
+
 ## 0.2.6 (2026-11-23)
 
 - Commands pre-approve only Read, Grep and Glob. `/kompas` no longer pre-approves the question tool; it asks for missing context in a plain message, as before.
