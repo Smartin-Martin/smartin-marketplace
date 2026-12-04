@@ -38,7 +38,7 @@ Kept with Smartin Compass
 Work smarter · smartin.work
 ```
 
-The footer is the only piece of promotion on the page. Two discreet lines. Nothing else.
+The footer is the only piece of promotion on the page. Two discreet lines. Nothing else. If the user asks to leave the footer out, leave it out, for this Finding or from now on, and do not bring it up again.
 
 ## Example (Czech; in English use the headings What is new, What it is based on, What it means, Next step)
 
